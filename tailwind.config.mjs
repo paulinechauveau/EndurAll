@@ -8,11 +8,11 @@ export default {
       colors: {
         // Palette dérivée du logo Endurall (dégradé bleu → violet → orange)
         brand: {
-          blue: '#1e40af',
-          indigo: '#4338ca',
-          violet: '#7c3aed',
-          orange: '#f97316',
-          red: '#ef4444',
+          blue: '#2f43a8',
+          indigo: '#4a4fc4',
+          violet: '#a35ddb',
+          orange: '#1f7378',
+          red: '#c45fc9',
           ink: '#0b1220', // texte sombre
         },
       },
@@ -22,9 +22,9 @@ export default {
       },
       backgroundImage: {
         'brand-gradient':
-          'linear-gradient(135deg, #1e40af 0%, #7c3aed 45%, #f97316 100%)',
+          'linear-gradient(135deg, #1f7378 0%, #2f43a8 50%, #a35ddb 100%)',
         'brand-gradient-soft':
-          'linear-gradient(135deg, rgba(30,64,175,0.08) 0%, rgba(124,58,237,0.08) 45%, rgba(249,115,22,0.08) 100%)',
+          'linear-gradient(135deg, rgba(31,115,120,0.08) 0%, rgba(47,67,168,0.08) 50%, rgba(163,93,219,0.08) 100%)',
       },
       keyframes: {
         'fade-up': {
